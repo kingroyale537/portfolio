@@ -15,58 +15,52 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Co-Founder</h4>
-                <h5>CallHQ.ai</h5>
+                <h4>OWNER</h4>
+                <h5>RTX DIGITAL</h5>
               </div>
               <h3>NOW</h3>
             </div>
             <p>
-              Building CallHQ.ai, a voice AI platform for
-              automating customer calls, support, and conversions.
+              We are a creative digital firm focused on building modern websites, apps, and brand experiences that help businesses grow. Combining design, technology, and strategy, we create fast, impactful, and user-focused digital solutions tailored to every brand’s vision.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Adobe</h4>
-                <h5>6+ years · Noida</h5>
+                <h4>Freelancer</h4>
+                <h5>2+ years · Upwork</h5>
               </div>
-              <h3>2017–24</h3>
+              <h3>2023–25</h3>
             </div>
             <p>
-              Senior Lead Software Engineer (Feb 2024 – May 2024). Lead Software
-              Engineer (Feb 2021 – Feb 2024). Software Engineer II (Dec 2017 –
-              Feb 2021): internationalization, globalization, and localization for
-              Adobe Technical Communication Suite; functional and linguistic testing
-              strategy; in-house tooling; collaboration with product and engineering
-              for high-quality localized releases.
+With 5+ years of experience in web and software development, I’ve worked with clients across multiple industries to build modern websites, web applications, custom software, and digital solutions. I specialize in creating responsive, high-performance, and visually engaging products tailored to business needs.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Consultant</h4>
-                <h5>Genpact Headstrong </h5>
+                <h4>Front end developer</h4>
+                <h5>Fiverr </h5>
               </div>
-              <h3>2016–17</h3>
+              <h3>2022–23</h3>
             </div>
             <p>
-              Sep 2016 – Nov 2017. Developed and maintained WCF services consumed
-              by the UI; deployment support across environments; NUnit tests and
-              coverage; bug fixes from QA and users; database work.
+Worked as a Front-End Developer on Fiverr, creating modern, responsive, and user-friendly websites for clients across different industries. Specialized in building clean UI designs, interactive web experiences, and optimized frontend interfaces using modern technologies. Focused on delivering high-quality work, smooth user experiences, fast performance, and maintaining strong client communication throughout projects.
+
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Sf Engineer</h4>
-                <h5>Infogain</h5>
+                <h4>Graphic designer</h4>
+                <h5>Guru</h5>
               </div>
-              <h3>2013-16</h3>
+              <h3>2020-22</h3>
             </div>
             <p>
-              Software engineering across enterprise projects, contributing to
-              design, development, and delivery of business applications.
+
+Worked as a Graphic Designer on Guru, creating visually engaging designs for clients across various industries. Specialized in branding, logo design, social media graphics, and marketing materials. Focused on delivering high-quality, creative solutions that effectively communicate brand messages and resonate with target audiences while maintaining strong client communication throughout projects.
+
             </p>
           </div>
         </div>

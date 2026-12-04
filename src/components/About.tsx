@@ -6,11 +6,8 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          I am currently co-founder of CallHQ.ai, building real-time voice AI for
-          businesses. I am a technologist at heart with strong business judgment—
-          I enjoy going from product strategy to hands-on engineering. My background
-          spans leadership at Adobe, founding Broki and CallHQ, and shipping
-          full-stack products end to end.
+I’m a full-stack developer and digital creator with 5+ years of experience building websites, apps, and custom software solutions. I specialize in creating modern, high-performing digital experiences that help businesses grow online and stand out from the competition.
+From sleek portfolio websites and scalable business platforms to branding, UI/UX design, and social media growth strategies, I combine creativity with technical expertise to deliver complete digital solutions. I work closely with brands, startups, and local businesses to turn ideas into impactful products that not only look great but also drive real results.
         </p>
       </div>
     </div>
